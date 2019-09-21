@@ -8,4 +8,4 @@
 
 # Pour le bonus du sprint - Scheduler
 
-* Il nous faut programmer la mise à jour du référentiel tout les x temps (temps à définir) afin de rester à jour sur les produits à commander
+* Il nous faut programmer la mise à jour du référentiel tous les x temps (temps à définir) afin de rester à jour sur les produits à commander
